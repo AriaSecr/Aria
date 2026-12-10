@@ -1,0 +1,7 @@
+# Voice (optional). Install with:  pip install -r requirements-voice.txt
+faster-whisper
+sounddevice
+numpy
+pyttsx3
+piper-tts
+openwakeword

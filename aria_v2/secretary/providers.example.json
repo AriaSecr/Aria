@@ -1,0 +1,11 @@
+{
+  "_readme": "Copy to providers.json (here or in ~/.secretary/). Order = priority: put your best model first. Providers with no key set are skipped, so only sign up for the ones you want. Free tiers and model ids change often: run `python main.py --check-providers` to verify each entry works, and fix ids against each provider's current model list. Keys go in .env, never in this file.",
+  "providers": [
+    {"name": "gemini",     "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/", "model": "gemini-2.5-flash",                         "api_key_env": "GEMINI_API_KEY"},
+    {"name": "groq",       "base_url": "https://api.groq.com/openai/v1",                           "model": "llama-3.3-70b-versatile",                  "api_key_env": "GROQ_API_KEY"},
+    {"name": "cerebras",   "base_url": "https://api.cerebras.ai/v1",                               "model": "llama-3.3-70b",                            "api_key_env": "CEREBRAS_API_KEY"},
+    {"name": "openrouter", "base_url": "https://openrouter.ai/api/v1",                             "model": "meta-llama/llama-3.3-70b-instruct:free",   "api_key_env": "OPENROUTER_API_KEY"},
+    {"name": "mistral",    "base_url": "https://api.mistral.ai/v1",                                "model": "mistral-small-latest",                     "api_key_env": "MISTRAL_API_KEY"},
+    {"name": "ollama",     "base_url": "http://localhost:11434/v1",                                "model": "qwen2.5:3b", "local": true, "max_chars": 8000}
+  ]
+}

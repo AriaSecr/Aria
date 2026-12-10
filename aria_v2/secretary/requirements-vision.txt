@@ -1,0 +1,3 @@
+# Webcam (optional). Install with:  pip install -r requirements-vision.txt
+# You also need Ollama and a small vision model:  ollama pull moondream
+opencv-python
